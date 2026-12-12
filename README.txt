@@ -1,0 +1,1 @@
+404 website. Upload index.html, style.css, script.js and the assets folder to the root of your GitHub Pages repository. For https://404mcserver.github.io/ the repository must be named 404mcserver.github.io.
